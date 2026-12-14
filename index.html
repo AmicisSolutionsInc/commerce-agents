@@ -1,479 +1,562 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amicis Commerce Agents - AI for Microsoft Dynamics 365 Commerce</title>
-    <meta name="description" content="AI Agents for Microsoft Dynamics 365 Commerce. Control Store Commerce and Commerce HQ with natural language using voice or chat.">
-    <link rel="icon" href="amicis-logo.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amicis Commerce Agents · AI agents for Microsoft Dynamics 365 Commerce</title>
+  <meta name="description" content="AI agents for Microsoft Dynamics 365 Commerce: Amicis Commerce Agents for store teams and business users, Amicis Commerce Hub for governance, plus Commerce Vision Agents, Commerce Voice Agents and Meeting Canvas.">
+  <meta name="theme-color" content="#faf8f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181c" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amicis Commerce Agents · AI agents for Microsoft Dynamics 365 Commerce">
+  <meta property="og:description" content="Ask in plain language. Agents act in Dynamics 365 Commerce, with approvals, policies and a full audit trail.">
+  <meta property="og:url" content="https://agent.amicis.cloud/">
+  <meta property="og:image" content="https://agent.amicis.cloud/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://agent.amicis.cloud/">
+  <link rel="icon" href="amicis-logo.svg" type="image/svg+xml">
+  <script>
+    // Set the theme before first paint so there's no flash.
+    (function () {
+      try { var t = localStorage.getItem("amicis.site.theme"); } catch (e) {}
+      document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css?v=2027.2">
+  <script src="assets/js/site.js?v=2027.2" defer></script>
 </head>
 <body>
-    <div class="marketing-container">
-        <!-- Sticky Header Navigation -->
-        <header class="sticky-header">
-            <div class="header-content">
-                <a href="#top" class="header-logo">
-                    <img src="amicis-logo.svg" alt="Amicis" class="logo-icon-img">
-                    <span class="logo-text">Amicis Commerce Agents</span>
-                </a>
-                <nav class="header-nav">
-                    <a href="#top" class="nav-link">Home</a>
-                    <a href="#agents" class="nav-link">Agents</a>
-                    <a href="#features" class="nav-link">Features</a>
-                    <a href="#how-it-works" class="nav-link">How It Works</a>
-                    <a href="#use-cases" class="nav-link">Use Cases</a>
-                    <a href="https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/signup" class="btn btn-primary btn-small">Sign Up Free</a>
-                </nav>
-            </div>
-        </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-        <!-- Hero Section -->
-        <section class="hero-section" id="top">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="gradient-coral">Your POS Has Ears.</span><br>
-                        <span class="gradient-gold">Stop Clicking, Start Commanding.</span>
-                    </h1>
-                    <p class="hero-description hero-description-large">
-                        The first voice-controlled AI Agent that sees your screen and drives Microsoft Dynamics 365 Commerce for you.
-                    </p>
-                    <p class="hero-description">
-                        Say <em>"find customer Karen Berg"</em> and the agent finds her. Say <em>"show me her purchase history"</em>
-                        and it fetches her orders directly from Commerce. No menu navigation. Instant results.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/signup" class="btn btn-primary btn-large">Get Started Free</a>
-                        <a href="#features" class="btn btn-secondary btn-large">Learn More</a>
-                    </div>
-                    <!-- Trust Badges in Hero -->
-                    <div class="hero-trust-badges">
-                        <div class="hero-trust-badge">
-                            <span class="badge-icon">🏆</span>
-                            <span class="badge-text">Microsoft Cloud Partner</span>
-                        </div>
-                        <div class="hero-trust-badge">
-                            <span class="badge-icon">🛒</span>
-                            <span class="badge-text">Microsoft Dynamics 365 Commerce Experts</span>
-                        </div>
-                        <div class="hero-trust-badge">
-                            <span class="badge-icon">🔐</span>
-                            <span class="badge-text">Enterprise Security</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <div class="ai-explainer-box">
-                        <div class="explainer-header">
-                            <span class="explainer-icon">🤖</span>
-                            <span class="explainer-title">What's an AI Agent?</span>
-                        </div>
-                        <p class="explainer-body">
-                            Unlike chatbots that just answer questions, an AI agent can actually <strong>do things</strong> like search 
-                            data, update tasks, and execute workflows on your behalf.
-                        </p>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <span class="stat-value">40+</span>
-                            <span class="stat-label">Commerce Actions</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-value">Voice</span>
-                            <span class="stat-label">or Chat Input</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-value">Remote</span>
-                            <span class="stat-label">Control</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <aside class="nrf-strip" aria-label="NRF 2027">
+    <div class="container">
+      <span><strong>Meet us at NRF 2027: Retail's Big Show</strong></span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>Booth #3121 with PartnerTech</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>January 10–12 · Javits Center, New York</span>
+      <a href="mailto:sales@amicissolutions.com?subject=Meeting%20at%20NRF%202027%20(booth%203121)">Book time with us</a>
+    </div>
+  </aside>
 
-        <!-- Video Demo Comparison Section -->
-        <section class="video-demo-section" id="demo">
-            <div class="section-header">
-                <h2 class="section-title">See the Difference</h2>
-                <p class="section-subtitle">Same task. One takes 30+ seconds of clicking. The other takes 2 seconds of talking.</p>
-            </div>
-            <div class="video-comparison">
-                <div class="video-card old-way">
-                    <div class="video-label">
-                        <span class="video-label-icon">🖱️</span>
-                        <span class="video-label-text">The Old Way</span>
-                    </div>
-                    <div class="video-wrapper">
-                        <video autoplay loop muted playsinline>
-                            <source src="media/StoreCommerceFindKarenShoeSize.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="video-stats old">
-                        <div class="video-stat">
-                            <span class="stat-number">8+</span>
-                            <span class="stat-desc">Clicks</span>
-                        </div>
-                        <div class="video-stat">
-                            <span class="stat-number">30+</span>
-                            <span class="stat-desc">Seconds</span>
-                        </div>
-                        <div class="video-stat emoji">
-                            <span class="stat-emoji">😤</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="video-vs">VS</div>
-                <div class="video-card new-way">
-                    <div class="video-label">
-                        <span class="video-label-icon">🎤</span>
-                        <span class="video-label-text">With Amicis Agent</span>
-                    </div>
-                    <div class="video-wrapper">
-                        <video autoplay loop muted playsinline>
-                            <source src="media/AmicisCommerceAgentFindKarenShoeSize.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="video-stats new">
-                        <div class="video-stat">
-                            <span class="stat-number">1</span>
-                            <span class="stat-desc">Voice Command</span>
-                        </div>
-                        <div class="video-stat">
-                            <span class="stat-number">2</span>
-                            <span class="stat-desc">Seconds</span>
-                        </div>
-                        <div class="video-stat emoji">
-                            <span class="stat-emoji">✅</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <p class="video-caption">Finding Karen Berg's shoe size: manual navigation vs. voice command</p>
-        </section>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Amicis Commerce Agents home">
+        <img src="amicis-logo.svg" alt="" width="34" height="34">
+        <span class="brand-text"><strong>Amicis Commerce Agents</strong><span>by Amicis Solutions</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#try">Live demo</a>
+        <a href="#scenarios">Scenarios</a>
+        <a href="#enterprise">Enterprise</a>
+        <a href="#nrf">NRF 2027</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon i-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"/></svg>
+          <svg class="icon i-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"/></svg>
+        </button>
+        <a class="btn btn-ghost hide-md" href="https://app-commerce-hub-img4ycg2q2arw.azurewebsites.net/">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-log-in"/></svg>Sign in
+        </a>
+        <a class="btn btn-primary hide-md" href="mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20demo">Book a demo</a>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="#products">Products</a>
+      <a href="#try">Live demo</a>
+      <a href="#scenarios">Scenarios</a>
+      <a href="#enterprise">Enterprise</a>
+      <a href="#nrf">NRF 2027</a>
+      <a class="btn btn-secondary" href="https://app-commerce-hub-img4ycg2q2arw.azurewebsites.net/">Sign in to Amicis Commerce Hub</a>
+      <a class="btn btn-primary" href="mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20demo">Book a demo</a>
+    </nav>
+  </header>
 
-        <!-- Agent Types Section -->
-        <section id="agents" class="agents-section">
-            <div class="section-header">
-                <h2 class="section-title">Purpose-Built AI Agents</h2>
-                <p class="section-subtitle">Specialized agents for every role in your Microsoft Dynamics 365 Commerce environment.</p>
-            </div>
-            <div class="agents-layout">
-                <div class="agent-card hq">
-                    <div class="agent-icon">🏢</div>
-                    <h3>Commerce HQ Agent</h3>
-                    <p class="agent-environment">For Finance & Operations • Commerce Headquarters</p>
-                    <ul class="agent-capabilities">
-                        <li>Workforce management and hiring</li>
-                        <li>Order management and fulfillment</li>
-                        <li>Inventory queries across locations</li>
-                        <li>Product and assortment management</li>
-                        <li>Reporting and analytics</li>
-                    </ul>
-                    <div class="agent-example">
-                        <span class="example-label">💬 Try saying:</span>
-                        <code>"Hire a new cashier for the downtown store starting next Monday"</code>
-                    </div>
-                    <div class="coming-soon-badge">Coming Soon</div>
-                </div>
-                <div class="agents-visual">
-                    <div class="device-mockup">
-                        <div class="screen-glow"></div>
-                        <div class="floating-card center">🛒</div>
-                        <div class="floating-card orbit-1">⚡</div>
-                        <div class="floating-card orbit-2">✨</div>
-                        <div class="floating-card orbit-3">📊</div>
-                        <div class="floating-card orbit-4">💬</div>
-                    </div>
-                </div>
-                <div class="agent-card store">
-                    <div class="agent-icon">🛒</div>
-                    <h3>Store Commerce Agent</h3>
-                    <p class="agent-environment">For POS terminals • Store Commerce App • Cloud POS</p>
-                    <ul class="agent-capabilities">
-                        <li>Customer lookup and purchase history</li>
-                        <li>Product search and inventory checks</li>
-                        <li>Clienteling and client book management</li>
-                        <li>Task management and checklists</li>
-                        <li>Voice-controlled transactions</li>
-                        <li>Real-time training and support</li>
-                    </ul>
-                    <div class="agent-example">
-                        <span class="example-label">💬 Try saying:</span>
-                        <code>"Find customer Karen Berg and show me her wish list"</code>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-sparkles"/></svg>For Microsoft Dynamics 365 Commerce</p>
+          <h1>AI agents that get work done <span class="accent">inside Dynamics 365 Commerce.</span></h1>
+          <p class="lead">Store associates, managers and head-office teams ask in plain language. Amicis Commerce Agents finds the product, builds the cart, looks up the customer or checks the price in Commerce, and asks before it changes anything. Amicis Commerce Hub governs every device with policies, approvals and a full audit trail.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20demo">Book a demo
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"/></svg></a>
+            <a class="btn btn-secondary btn-lg" href="https://app-commerce-hub-img4ycg2q2arw.azurewebsites.net/">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-log-in"/></svg>Sign in to Amicis Commerce Hub</a>
+          </div>
+          <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-play"/></svg><a class="text-link" href="#try">Or try Commerce Agents in your browser, no sign-in needed</a></p>
+        </div>
+        <div class="hero-visual" aria-label="Amicis Commerce Agents and Amicis Commerce Hub">
+          <figure class="window window--main" style="margin:0">
+            <div class="window-bar"><img src="amicis-logo.svg" alt="">Amicis Commerce Agents<span class="controls" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <img class="only-light" src="assets/img/ca-hero-light.webp" width="1600" height="1000" alt="Amicis Commerce Agents: the Products & Stock agent finds jeans, shows sizes and stock, and adds a pair to the cart, with product tiles alongside">
+            <img class="only-dark" src="assets/img/ca-hero-dark.webp" width="1600" height="1000" alt="Amicis Commerce Agents: the Products & Stock agent finds jeans, shows sizes and stock, and adds a pair to the cart, with product tiles alongside">
+          </figure>
+          <figure class="window window--float" style="margin:0">
+            <div class="window-bar"><img src="amicis-logo.svg" alt="">Amicis Commerce Hub<span class="controls" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <img class="only-light" src="assets/img/hub-fleet-light.webp" width="1600" height="956" alt="Amicis Commerce Hub fleet view listing store devices, their status, signed-in person and agent">
+            <img class="only-dark" src="assets/img/hub-fleet-dark.webp" width="1600" height="956" alt="Amicis Commerce Hub fleet view listing store devices, their status, signed-in person and agent">
+          </figure>
+          <span class="float-label"><span class="pulse" aria-hidden="true"></span>Every device governed</span>
+        </div>
+      </div>
+    </section>
 
-        <!-- Features Section -->
-        <section id="features" class="features-section">
-            <h2 class="section-title">Why Microsoft Dynamics 365 Teams Choose Amicis Commerce Agents</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🎤</div>
-                    <h3>Voice-First POS Control</h3>
-                    <p>Say what you want done and the agent does it. Search products, look up customers, check inventory, manage tasks using natural conversation instead of menu navigation.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🏪</div>
-                    <h3>Manage All Stores From Anywhere</h3>
-                    <p>See every POS terminal across your organization in one dashboard. Send commands remotely. No VPN, no remote desktop sessions, no waiting for someone to walk to the register.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔌</div>
-                    <h3>Works With Your Existing Setup</h3>
-                    <p>No POS extensions. No code changes. No developer involvement. The agent connects to your existing Store Commerce installation in minutes and starts working immediately.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🛒</div>
-                    <h3>40+ Commerce API Actions</h3>
-                    <p>Deep integration with Commerce Retail Server APIs. Product search, customer lookup, purchase history, wish lists, task management, client books are all accessible through voice or chat.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📚</div>
-                    <h3>Instant Training & Support</h3>
-                    <p>New employees ask the agent instead of interrupting managers. It sees the current screen, understands the context, and guides them through complex tasks.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📊</div>
-                    <h3>Conversation History & Insights</h3>
-                    <p>See every question your staff asks the AI. Identify training gaps. Track what's happening across stores. Full audit trail for compliance without the paperwork.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- How It Works Section -->
-        <section id="how-it-works" class="how-it-works-section">
-            <div class="section-header">
-                <h2 class="section-title">No Code Changes Required</h2>
-                <p class="section-subtitle">The agent connects to your existing Microsoft Dynamics 365 Commerce installation without modifications.</p>
-            </div>
-            <div class="how-it-works-grid">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3>Install the Agent</h3>
-                    <p>Download and run the installer on your POS terminal. Takes less than 5 minutes.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3>Connect to Store Commerce</h3>
-                    <p>The agent automatically connects to your running POS with no Commerce extensions needed.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3>Start Talking</h3>
-                    <p>Say what you want done. The agent sees your screen, understands the context, and takes action.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- What Makes This Different Section -->
-        <section id="difference" class="difference-section">
-            <div class="section-header">
-                <h2 class="section-title">This Isn't Just a Chatbot</h2>
-                <p class="section-subtitle">Most AI tools just answer questions. This agent actually does things.</p>
-            </div>
-            <div class="comparison-table">
-                <div class="comparison-row header">
-                    <div class="comparison-cell"></div>
-                    <div class="comparison-cell">Traditional Chatbot</div>
-                    <div class="comparison-cell highlight">Amicis Agent</div>
-                </div>
-                <div class="comparison-row">
-                    <div class="comparison-cell label">Screen Awareness</div>
-                    <div class="comparison-cell">❌ Can't see your POS</div>
-                    <div class="comparison-cell highlight">✓ Sees your screen + accesses Commerce APIs</div>
-                </div>
-                <div class="comparison-row">
-                    <div class="comparison-cell label">Takes Action</div>
-                    <div class="comparison-cell">❌ Only answers questions</div>
-                    <div class="comparison-cell highlight">✓ Fetches data, updates records, automates tasks</div>
-                </div>
-                <div class="comparison-row">
-                    <div class="comparison-cell label">Integration</div>
-                    <div class="comparison-cell">❌ Requires custom development</div>
-                    <div class="comparison-cell highlight">✓ Works instantly, no code changes</div>
-                </div>
-                <div class="comparison-row">
-                    <div class="comparison-cell label">Voice Control</div>
-                    <div class="comparison-cell">❌ Text only</div>
-                    <div class="comparison-cell highlight">✓ Voice-first with audio responses</div>
-                </div>
-                <div class="comparison-row">
-                    <div class="comparison-cell label">Remote Management</div>
-                    <div class="comparison-cell">❌ Not available</div>
-                    <div class="comparison-cell highlight">✓ Cloud hub for all stores</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Use Cases -->
-        <section id="use-cases" class="use-cases-section">
-            <div class="section-header">
-                <h2 class="section-title">Real Problems, Real Solutions</h2>
-                <p class="section-subtitle">See how voice commands can optimize your operations.</p>
-            </div>
-            <div class="use-cases-grid">
-                <div class="use-case-card">
-                    <div class="use-case-icon">⚡</div>
-                    <h3 class="use-case-title">The 8-Click Problem</h3>
-                    <p class="use-case-scenario">Looking up a customer's purchase history used to mean: navigate to customers, search, select, click history tab, wait, scroll. That's 8+ clicks and 30+ seconds every time. The agent fetches it directly from Commerce APIs.</p>
-                    <div class="use-case-example">
-                        <span class="example-prompt">"Show me Karen Berg's recent purchases"</span>
-                    </div>
-                    <div class="use-case-benefit">
-                        <span class="benefit-label">Result:</span>
-                        <span class="benefit-text">Instant results from Commerce, zero clicks</span>
-                    </div>
-                </div>
-                <div class="use-case-card">
-                    <div class="use-case-icon">👋</div>
-                    <h3 class="use-case-title">New Employee Training</h3>
-                    <p class="use-case-scenario">New hires constantly interrupt managers with 'how do I...?' questions. Training takes weeks. Mistakes are common.</p>
-                    <div class="use-case-example">
-                        <span class="example-prompt">"How do I process a return for a customer?"</span>
-                    </div>
-                    <div class="use-case-benefit">
-                        <span class="benefit-label">Result:</span>
-                        <span class="benefit-text">Productive in days, not weeks</span>
-                    </div>
-                </div>
-                <div class="use-case-card">
-                    <div class="use-case-icon">👑</div>
-                    <h3 class="use-case-title">Personal Client Relationships</h3>
-                    <p class="use-case-scenario">Great associates remember their customers. But juggling client books, preferences, and follow-ups while serving the line? Nearly impossible.</p>
-                    <div class="use-case-example">
-                        <span class="example-prompt">"Show me my client book. Add Karen Berg with a note that she's interested in Surface laptops"</span>
-                    </div>
-                    <div class="use-case-benefit">
-                        <span class="benefit-label">Result:</span>
-                        <span class="benefit-text">Build VIP relationships effortlessly</span>
-                    </div>
-                </div>
-                <div class="use-case-card">
-                    <div class="use-case-icon">📋</div>
-                    <h3 class="use-case-title">Store Task Management</h3>
-                    <p class="use-case-scenario">Checklists get lost. Tasks slip through the cracks during busy shifts. Managers only find out when it's too late.</p>
-                    <div class="use-case-example">
-                        <span class="example-prompt">"What tasks are due today? Mark the inventory count as complete"</span>
-                    </div>
-                    <div class="use-case-benefit">
-                        <span class="benefit-label">Result:</span>
-                        <span class="benefit-text">Nothing falls through the cracks</span>
-                    </div>
-                </div>
-                <div class="use-case-card">
-                    <div class="use-case-icon">🔍</div>
-                    <h3 class="use-case-title">Product Discovery</h3>
-                    <p class="use-case-scenario">Customer asks 'do you have this in blue?' Associate stops everything to search the catalog. Customer waits. Line grows.</p>
-                    <div class="use-case-example">
-                        <span class="example-prompt">"Is this available in blue? What sizes do we have in stock?"</span>
-                    </div>
-                    <div class="use-case-benefit">
-                        <span class="benefit-label">Result:</span>
-                        <span class="benefit-text">Answer while still helping the customer</span>
-                    </div>
-                </div>
-                <div class="use-case-card">
-                    <div class="use-case-icon">🔧</div>
-                    <h3 class="use-case-title">Self-Correcting Issues</h3>
-                    <p class="use-case-scenario">After an update, cryptic error appears. Associate reports it. Manager calls IT. IT opens a ticket. Days later they find a missing HQ configuration.</p>
-                    <div class="use-case-example">
-                        <span class="example-prompt">"What does this error mean and can you fix it?"</span>
-                    </div>
-                    <div class="use-case-benefit">
-                        <span class="benefit-label">Result:</span>
-                        <span class="benefit-text">AI reviews the POS logs, checks Headquarters, and fixes the missing configuration automatically.</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section id="signup" class="cta-section">
-            <h2>Ready to fire up Amicis Commerce Agents in your environment?</h2>
-            <p>See how voice commands and intelligent automation can transform operations, from the store floor to headquarters. No code changes required. Start with one agent and scale from there.</p>
-            <a href="https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/signup" class="btn btn-primary btn-large">Start Free Today</a>
-        </section>
-
-        <!-- Trust Section -->
-        <section class="trust-section">
-            <div class="trust-content">
-                <h3>Built by Microsoft Dynamics 365 Experts</h3>
-                <p>
-                    <strong>Amicis Solutions</strong> is a Microsoft Cloud Partner with 15+ years specializing in 
-                    Microsoft Dynamics 365 for Retail, Restaurants, Convenience, and Hospitality. We've implemented 
-                    Store Commerce for customers all around the world, and built this agent to solve the problems we 
-                    see every day.
-                </p>
-                <div class="trust-badges">
-                    <div class="trust-badge">
-                        <span class="badge-icon">🏆</span>
-                        <span class="badge-text">Microsoft Cloud Partner</span>
-                    </div>
-                    <div class="trust-badge">
-                        <span class="badge-icon">🛒</span>
-                        <span class="badge-text">Microsoft Dynamics 365 Commerce</span>
-                    </div>
-                    <div class="trust-badge">
-                        <span class="badge-icon">🏢</span>
-                        <span class="badge-text">Microsoft Dynamics 365 Finance & Operations</span>
-                    </div>
-                    <div class="trust-badge">
-                        <span class="badge-icon">📦</span>
-                        <span class="badge-text">Microsoft Dynamics 365 Supply Chain Management</span>
-                    </div>
-                    <div class="trust-badge">
-                        <span class="badge-icon">🔐</span>
-                        <span class="badge-text">Enterprise Security</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <img src="amicis-logo.svg" alt="Amicis" class="logo-icon-img">
-                    <span class="logo-text">Amicis Commerce Agents</span>
-                </div>
-                <div class="footer-links">
-                    <a href="https://github.com/AmicisSolutionsInc/commerce-agents/wiki" target="_blank">Documentation</a>
-                    <span class="separator">•</span>
-                    <a href="https://github.com/AmicisSolutionsInc/commerce-agents/issues" target="_blank">Support</a>
-                </div>
-                <p class="footer-copyright">
-                    © 2026 Amicis Solutions Inc. Microsoft Cloud Partner for Retail, Restaurants, Convenience & Hospitality.
-                </p>
-            </div>
-        </footer>
-
-        <!-- Back to Top Button -->
-        <a href="#top" class="back-to-top" id="backToTop" title="Back to Top">↑</a>
+    <!-- Trust bar -->
+    <div class="trust">
+      <ul class="container">
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge-check"/></svg>Microsoft Cloud Partner</li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-building-complex"/></svg>Dynamics 365 Commerce and Finance &amp; Operations specialists</li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-key-round"/></svg>Microsoft Entra ID sign-in</li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield-check"/></svg>Signed Windows apps for x64 and Arm64</li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mic"/></svg>Voice transcribed on the device</li>
+      </ul>
     </div>
 
-    <script>
-        // Back to top button visibility
-        (function() {
-            var btn = document.getElementById('backToTop');
-            if (!btn) return;
-            
-            function updateVisibility() {
-                if (window.scrollY > 200) {
-                    btn.classList.add('visible');
-                } else {
-                    btn.classList.remove('visible');
-                }
-            }
-            
-            window.addEventListener('scroll', updateVisibility);
-            updateVisibility();
-        })();
-    </script>
+    <!-- Product suite -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">The Amicis Commerce suite</p>
+          <h2>One family of agents, from the register to headquarters.</h2>
+          <p>Each product works on its own and they work better together. Commerce Hub governs the apps your teams use, store by store.</p>
+        </div>
+        <div class="bento">
+          <a class="card span-4 row-2 reveal" href="#commerce-agents">
+            <div class="bento-head"><span class="card-icon" style="margin:0"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-monitor-smartphone"/></svg></span><h3>Amicis Commerce Agents</h3></div>
+            <p>The Windows app for store associates and business users. Six role-based agents work directly with Store Commerce, the Commerce Scale Unit and Commerce headquarters in Finance &amp; Operations.</p>
+            <div class="bento-shot">
+              <img class="only-light" src="assets/img/ca-hero-light.webp" width="1600" height="1000" alt="" loading="lazy">
+              <img class="only-dark" src="assets/img/ca-hero-dark.webp" width="1600" height="1000" alt="" loading="lazy">
+            </div>
+          </a>
+          <a class="card reveal" href="#hub">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield-check"/></svg></span>
+            <h3>Amicis Commerce Hub</h3>
+            <p>Fleet status, live remote assist, approvals, policies with store overrides, a kill switch and a complete audit log, all behind Microsoft Entra sign-in.</p>
+            <span class="text-link">Explore the Hub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"/></svg></span>
+          </a>
+          <a class="card reveal" href="#vision">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-scan-line"/></svg></span>
+            <h3>Amicis Commerce Vision Agents</h3>
+            <p>Store-floor AI that sees and listens. Smart basket, inventory counts, queue insight and more, entirely on an edge device.</p>
+            <span class="text-link">See the modes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"/></svg></span>
+          </a>
+          <a class="card span-3 reveal" href="#voice">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-audio-lines"/></svg></span>
+            <h3>Amicis Commerce Voice Agents <span class="badge">Preview</span></h3>
+            <p>Real-time voice ordering connected to Dynamics 365 Commerce, built on Microsoft Foundry.</p>
+            <span class="text-link">Hear how it works <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"/></svg></span>
+          </a>
+          <a class="card span-3 reveal" href="#meeting-canvas">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-file-text"/></svg></span>
+            <h3>Amicis Meeting Canvas</h3>
+            <p>Live meeting transcription on the device, AI notes and insights, and Word export. Governed by the Hub.</p>
+            <span class="text-link">Learn more <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commerce Agents -->
+    <section class="section section--soft" id="commerce-agents">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-monitor-smartphone"/></svg>Amicis Commerce Agents</p>
+          <h2>An agent for every role in the store and at headquarters.</h2>
+          <p>Pick the agent for the job and ask. Results open as product, cart and customer tiles next to the conversation, ready for the next step.</p>
+        </div>
+
+        <div class="tour" data-tabs>
+          <div class="tablist" role="tablist" aria-label="Commerce Agents">
+            <button class="tab" role="tab" id="tab-products" aria-controls="panel-products" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-package"/></svg>Products &amp; Stock</button>
+            <button class="tab" role="tab" id="tab-cart" aria-controls="panel-cart" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shopping-cart"/></svg>Cart &amp; Checkout</button>
+            <button class="tab" role="tab" id="tab-client" aria-controls="panel-client" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg>Clienteling</button>
+            <button class="tab" role="tab" id="tab-tasks" aria-controls="panel-tasks" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-list-checks"/></svg>Tasks</button>
+            <button class="tab" role="tab" id="tab-aisle" aria-controls="panel-aisle" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-globe"/></svg>Endless Aisle</button>
+            <button class="tab" role="tab" id="tab-hq" aria-controls="panel-hq" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-building-complex"/></svg>Commerce HQ</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-products" aria-labelledby="tab-products" style="view-transition-name: tour">
+            <div>
+              <h3>Products &amp; Stock</h3>
+              <p>Find products, explain sizes and colors, quote prices and check stock here, at nearby stores and in the online warehouse. When the shopper is ready, add it to the cart.</p>
+              <div class="prompt"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-message-square"/></svg><q>Are the Shatter Proof Sport Sunglasses in stock?</q></div>
+            </div>
+            <div class="shot"><img class="only-light" src="assets/img/ca-products-light.webp" width="1600" height="956" alt="Products & Stock agent showing a product with price and stock at each store" loading="lazy"><img class="only-dark" src="assets/img/ca-products-dark.webp" width="1600" height="956" alt="Products & Stock agent showing a product with price and stock at each store" loading="lazy"></div>
+          </div>
+          <div class="tabpanel" role="tabpanel" id="panel-cart" aria-labelledby="tab-cart" hidden>
+            <div>
+              <h3>Cart &amp; Checkout</h3>
+              <p>Add items, change quantities, remove lines, attach a customer and park the sale. When something is unclear, the agent asks with one-tap answers. Before it changes the cart, it asks for approval.</p>
+              <div class="prompt"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-message-square"/></svg><q>Add the Contoso Trail Runner to the cart</q></div>
+            </div>
+            <div class="shot"><img class="only-light" src="assets/img/ca-question-light.webp" width="1600" height="956" alt="Cart & Checkout agent asking which size to add, with sizes as buttons" loading="lazy"><img class="only-dark" src="assets/img/ca-question-dark.webp" width="1600" height="956" alt="Cart & Checkout agent asking which size to add, with sizes as buttons" loading="lazy"></div>
+          </div>
+          <div class="tabpanel" role="tabpanel" id="panel-client" aria-labelledby="tab-client" hidden>
+            <div>
+              <h3>Clienteling</h3>
+              <p>Look up customers, loyalty status, purchase and order history and wish lists, keep the client book and notes up to date, and suggest personal recommendations.</p>
+              <div class="prompt"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-message-square"/></svg><q>Recommend something for Karen Berg</q></div>
+            </div>
+            <div class="shot"><img class="only-light" src="assets/img/ca-clienteling-light.webp" width="1600" height="956" alt="Clienteling agent recommending three products for a Gold loyalty member" loading="lazy"><img class="only-dark" src="assets/img/ca-clienteling-dark.webp" width="1600" height="956" alt="Clienteling agent recommending three products for a Gold loyalty member" loading="lazy"></div>
+          </div>
+          <div class="tabpanel" role="tabpanel" id="panel-tasks" aria-labelledby="tab-tasks" hidden>
+            <div>
+              <h3>Tasks</h3>
+              <p>See task lists and checklists, what is overdue and who owns it, add tasks and mark them done, without leaving the register.</p>
+              <div class="prompt"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-message-square"/></svg><q>Which of my tasks are overdue?</q></div>
+            </div>
+            <div class="shot"><img class="only-light" src="assets/img/ca-tasks-light.webp" width="1600" height="956" alt="Tasks agent listing overdue store tasks" loading="lazy"><img class="only-dark" src="assets/img/ca-tasks-dark.webp" width="1600" height="956" alt="Tasks agent listing overdue store tasks" loading="lazy"></div>
+          </div>
+          <div class="tabpanel" role="tabpanel" id="panel-aisle" aria-labelledby="tab-aisle" hidden>
+            <div>
+              <h3>Endless Aisle</h3>
+              <p>Shelf empty? Search the whole assortment, check online availability and place a ship-to-home order through the Dynamics 365 Commerce online channel, so the sale isn't lost.</p>
+              <div class="prompt"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-message-square"/></svg><q>Ship the Contoso Trail Runner to Karen's home</q></div>
+            </div>
+            <div class="shot"><img class="only-light" src="assets/img/ca-aisle-light.webp" width="1600" height="956" alt="Endless Aisle agent confirming a ship-to-home order" loading="lazy"><img class="only-dark" src="assets/img/ca-aisle-dark.webp" width="1600" height="956" alt="Endless Aisle agent confirming a ship-to-home order" loading="lazy"></div>
+          </div>
+          <div class="tabpanel" role="tabpanel" id="panel-hq" aria-labelledby="tab-hq" hidden>
+            <div>
+              <h3>Commerce HQ</h3>
+              <p>Work with Commerce headquarters in Finance &amp; Operations: released products, retail prices and trade agreements, discounts, assortments, channels and replenishment. It confirms before changing data.</p>
+              <div class="prompt"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-message-square"/></svg><q>Show released product pricing for the trail runner</q></div>
+            </div>
+            <div class="shot"><img class="only-light" src="assets/img/ca-hq-light.webp" width="1600" height="956" alt="Commerce HQ agent showing a released product record with price and margin" loading="lazy"><img class="only-dark" src="assets/img/ca-hq-dark.webp" width="1600" height="956" alt="Commerce HQ agent showing a released product record with price and margin" loading="lazy"></div>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-top: clamp(48px, 6vw, 72px)">
+          <div class="card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-workflow"/></svg></span>
+            <h3>Connected to Dynamics 365 Commerce</h3>
+            <p>Works with Store Commerce at the register, the Commerce Scale Unit and Commerce headquarters in Finance &amp; Operations. Switch between environments in Settings.</p>
+          </div>
+          <div class="card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mic"/></svg></span>
+            <h3>Talk, type or show it</h3>
+            <p>Dictate with a press of the mic. Speech is transcribed on the PC with NVIDIA Nemotron and audio never leaves the device. Attach a screenshot or an image when words aren't enough.</p>
+          </div>
+          <div class="card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wifi-off"/></svg></span>
+            <h3>Ready for real store networks</h3>
+            <p>Choose from cloud AI models or run a local model. A built-in product-image server keeps tiles fast, even when the connection isn't.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live demo -->
+    <section class="section" id="try">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-play"/></svg>Try it live</p>
+          <h2>Take Commerce Agents for a spin.</h2>
+          <p>This is the real Commerce Agents interface running in your browser with sample retail data. Pick an agent, tap a suggestion, approve an action.</p>
+        </div>
+        <div class="demo-frame reveal">
+          <div class="demo-viewport" id="demo-viewport">
+            <div class="demo-poster">
+              <img class="only-light" src="assets/img/ca-hero-light.webp" alt="" loading="lazy">
+              <img class="only-dark" src="assets/img/ca-hero-dark.webp" alt="" loading="lazy">
+              <div class="demo-poster-card">
+                <h3>Interactive demo</h3>
+                <p>Sample data only. Nothing to install, no sign-in, and nothing you type leaves this page.</p>
+                <button class="btn btn-primary btn-lg" id="start-demo" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-play"/></svg>Start the demo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="demo-meta">
+          <div class="chip-row" aria-label="Things to try">
+            <span class="chip"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-package"/></svg>Products &amp; Stock: "Are the sunglasses in stock?"</span>
+            <span class="chip"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shopping-cart"/></svg>Cart &amp; Checkout: "Park the sale"</span>
+            <span class="chip"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-building-complex"/></svg>Commerce HQ: "List active discounts"</span>
+          </div>
+          <a class="text-link" href="try/" target="_blank" rel="noopener">Open full screen <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commerce Hub -->
+    <section class="section section--soft" id="hub">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield-check"/></svg>Amicis Commerce Hub</p>
+          <h2>Govern every device from one place.</h2>
+          <p>See which registers are online and who is signed in, help a store from your desk, and decide which agents, models and actions each store may use. Every change is audited.</p>
+        </div>
+        <div class="vertical-tour" data-tabs aria-orientation="vertical">
+          <div class="tablist" role="tablist" aria-label="Commerce Hub" aria-orientation="vertical">
+            <button class="tab" role="tab" id="htab-overview" aria-controls="hpanel-overview" aria-selected="true"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-activity"/></svg>Overview</span><small>Devices online, pending approvals and policy status at a glance.</small></button>
+            <button class="tab" role="tab" id="htab-fleet" aria-controls="hpanel-fleet" aria-selected="false" tabindex="-1"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-monitor-smartphone"/></svg>Fleet</span><small>Every PC running Commerce Agents or Meeting Canvas, by store.</small></button>
+            <button class="tab" role="tab" id="htab-assist" aria-controls="hpanel-assist" aria-selected="false" tabindex="-1"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-eye"/></svg>Live assist</span><small>Watch a conversation, send a prompt, answer an approval.</small></button>
+            <button class="tab" role="tab" id="htab-approvals" aria-controls="hpanel-approvals" aria-selected="false" tabindex="-1"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-hand"/></svg>Approvals</span><small>Tool calls waiting on a person, across every store.</small></button>
+            <button class="tab" role="tab" id="htab-policies" aria-controls="hpanel-policies" aria-selected="false" tabindex="-1"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-lock"/></svg>Policies</span><small>Agents, models, approvals, blocked tools and a kill switch.</small></button>
+            <button class="tab" role="tab" id="htab-stores" aria-controls="hpanel-stores" aria-selected="false" tabindex="-1"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-store"/></svg>Stores</span><small>Organization and store hierarchy with per-store overrides.</small></button>
+            <button class="tab" role="tab" id="htab-audit" aria-controls="hpanel-audit" aria-selected="false" tabindex="-1"><span class="tab-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-scroll-text"/></svg>Audit log</span><small>Every remote action, policy, role and device change.</small></button>
+          </div>
+          <div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-overview" aria-labelledby="htab-overview"><div class="shot"><img class="only-light" src="assets/img/hub-overview-light.webp" width="1600" height="956" alt="Commerce Hub overview with devices online, approvals waiting, policy status and recent activity" loading="lazy"><img class="only-dark" src="assets/img/hub-overview-dark.webp" width="1600" height="956" alt="Commerce Hub overview with devices online, approvals waiting, policy status and recent activity" loading="lazy"></div></div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-fleet" aria-labelledby="htab-fleet" hidden><div class="shot"><img class="only-light" src="assets/img/hub-fleet-light.webp" width="1600" height="956" alt="Commerce Hub fleet list" loading="lazy"><img class="only-dark" src="assets/img/hub-fleet-dark.webp" width="1600" height="956" alt="Commerce Hub fleet list" loading="lazy"></div></div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-assist" aria-labelledby="htab-assist" hidden><div class="shot"><img class="only-light" src="assets/img/hub-device-light.webp" width="1600" height="956" alt="Watching a store device live with an approval waiting and the device's policy" loading="lazy"><img class="only-dark" src="assets/img/hub-device-dark.webp" width="1600" height="956" alt="Watching a store device live with an approval waiting and the device's policy" loading="lazy"></div></div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-approvals" aria-labelledby="htab-approvals" hidden><div class="shot"><img class="only-light" src="assets/img/hub-approvals-light.webp" width="1600" height="956" alt="Commerce Hub approvals queue" loading="lazy"><img class="only-dark" src="assets/img/hub-approvals-dark.webp" width="1600" height="956" alt="Commerce Hub approvals queue" loading="lazy"></div></div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-policies" aria-labelledby="htab-policies" hidden><div class="shot"><img class="only-light" src="assets/img/hub-policies-light.webp" width="1600" height="956" alt="Organization policy with agents, models, approvals and blocked tools" loading="lazy"><img class="only-dark" src="assets/img/hub-policies-dark.webp" width="1600" height="956" alt="Organization policy with agents, models, approvals and blocked tools" loading="lazy"></div></div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-stores" aria-labelledby="htab-stores" hidden><div class="shot"><img class="only-light" src="assets/img/hub-stores-light.webp" width="1600" height="956" alt="Stores in the organization" loading="lazy"><img class="only-dark" src="assets/img/hub-stores-dark.webp" width="1600" height="956" alt="Stores in the organization" loading="lazy"></div></div>
+            <div class="tabpanel" role="tabpanel" id="hpanel-audit" aria-labelledby="htab-audit" hidden><div class="shot"><img class="only-light" src="assets/img/hub-audit-light.webp" width="1600" height="956" alt="Commerce Hub audit log" loading="lazy"><img class="only-dark" src="assets/img/hub-audit-dark.webp" width="1600" height="956" alt="Commerce Hub audit log" loading="lazy"></div></div>
+          </div>
+        </div>
+        <div class="hero-ctas reveal" style="margin-top: 40px">
+          <a class="btn btn-primary" href="https://app-commerce-hub-img4ycg2q2arw.azurewebsites.net/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-log-in"/></svg>Sign in to Amicis Commerce Hub</a>
+          <a class="btn btn-secondary" href="mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20Hub%20walkthrough">Ask for a guided walkthrough</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision Agents -->
+    <section class="section" id="vision">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-scan-line"/></svg>Amicis Commerce Vision Agents</p>
+          <h2>Store-floor AI that sees, listens and acts, on the device.</h2>
+          <p>A compact NVIDIA Jetson edge computer and a camera become a set of retail agents. Detection, recognition and speech all run locally, so it works offline and nothing is sent to the cloud.</p>
+          <div class="stat-row">
+            <div class="stat"><b>6</b><span>in-store modes</span></div>
+            <div class="stat"><b>0</b><span>cloud calls</span></div>
+            <div class="stat"><b>Offline</b><span>runs without internet</span></div>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shopping-cart"/></svg></span><h3>Smart Basket</h3><p>Items placed in the basket zone are recognized and added to a Commerce-ready cart. Unknown items get an AI-drafted catalog entry.</p></article>
+          <article class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-boxes"/></svg></span><h3>Inventory</h3><p>Point the camera at a shelf, bin or pallet. Items going in and out are tracked live, and a single "count now" reconciles on-hand to exactly what is there.</p></article>
+          <article class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg></span><h3>Queue Buster</h3><p>Head count, queue order and wait times, with join and leave events, so staff can open a lane before the line builds.</p></article>
+          <article class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shirt"/></svg></span><h3>Style Advisor</h3><p>Reads a shopper's outfit and suggests looks to complete it.</p></article>
+          <article class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-id-card"/></svg></span><h3>Badge Scan</h3><p>Finds an event badge, locks on and reads name, company and badge type into a visitor list.</p></article>
+          <article class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-dumbbell"/></svg></span><h3>Fitness Coach</h3><p>Recognizes the exercise, counts reps, scores form and times holds, plus a desk-break coach for seated work.</p></article>
+        </div>
+        <div class="voice-cmds reveal">
+          <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mic"/></svg>Hands-free in every mode</h3>
+          <div class="chip-row">
+            <span class="chip">"Add two more of these"</span>
+            <span class="chip">"Remove the cooler"</span>
+            <span class="chip">"Count now"</span>
+            <span class="chip">"Mark one unit crushed"</span>
+            <span class="chip">"Switch to inventory"</span>
+            <span class="chip">"Check out"</span>
+          </div>
+          <p style="margin-top:14px;color:var(--ca-text-soft)">Push to talk, or speak hands-free. Anything else becomes a question about the product in view, answered from the local catalog and stock.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voice Agents -->
+    <section class="section section--soft" id="voice">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-audio-lines"/></svg>Amicis Commerce Voice Agents <span class="badge">Preview</span></p>
+          <h2 style="font-size: var(--fs-h2)">Customers order by talking. Orders land in Commerce.</h2>
+          <p style="margin-top:16px;font-size:var(--fs-lead);color:var(--ca-text-soft)">A real-time, speech-to-speech ordering agent for restaurants, quick service, drive-thru and kiosks. It reads the menu, specials and options from Dynamics 365 Commerce, takes the order in natural conversation and submits it to Commerce, while the cart updates on screen.</p>
+          <ul class="feature-list">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-sparkles"/></svg><div><strong>Built on Microsoft Foundry.</strong> <span>Uses Azure Speech Voice Live, a fully managed speech-to-speech service, with your choice of real-time models.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-headset"/></svg><div><strong>Made for noisy places.</strong> <span>Noise suppression, echo cancellation, and interruption and end-of-turn detection keep the conversation natural.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-globe"/></svg><div><strong>Your brand's voice, in many languages.</strong> <span>140+ speech recognition locales, hundreds of voices and optional custom brand voices.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-workflow"/></svg><div><strong>Connected to Commerce.</strong> <span>Menu categories, specials, variants and modifiers come from Commerce, and orders are created there.</span></div></li>
+          </ul>
+        </div>
+        <div class="mock reveal" aria-label="Illustration of a voice order in progress">
+          <div class="mock-head"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-audio-lines"/></svg>Voice order<span class="badge badge--ok">Listening</span></div>
+          <div class="mock-body two">
+            <div class="mock-pane">
+              <h4>Conversation</h4>
+              <div class="bubble agent"><small>Agent</small>Hi! What can I get started for you today?</div>
+              <div class="bubble user"><small>Guest</small>A large pepperoni, hand tossed, and add mushrooms.</div>
+              <div class="bubble agent"><small>Agent</small>Got it. Anything to drink with that?</div>
+              <div class="bubble user"><small>Guest</small>Two sparkling waters, that's it.</div>
+              <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="mock-pane">
+              <h4>Order</h4>
+              <div class="line-item"><div>Large pepperoni<small>Hand tossed · Mushrooms</small></div><div>$18.99</div></div>
+              <div class="line-item"><div>Sparkling water<small>× 2</small></div><div>$5.00</div></div>
+              <div class="line-total"><span>Total</span><span>$23.99</span></div>
+              <span class="chip" style="justify-self:start"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg>Sent to Dynamics 365 Commerce</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meeting Canvas -->
+    <section class="section" id="meeting-canvas">
+      <div class="container split split--rev">
+        <div class="reveal">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-file-text"/></svg>Amicis Meeting Canvas</p>
+          <h2 style="font-size: var(--fs-h2)">Every workshop and store meeting, captured.</h2>
+          <p style="margin-top:16px;font-size:var(--fs-lead);color:var(--ca-text-soft)">A Windows app that transcribes meetings live from the microphone and the PC's audio, turns them into notes and insights, and exports a Word document when you're done.</p>
+          <ul class="feature-list">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mic"/></svg><div><strong>Transcribed on the device.</strong> <span>Speech recognition runs locally with NVIDIA Nemotron.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-sparkles"/></svg><div><strong>AI notes and insights.</strong> <span>Decisions, actions and highlights on a workshop canvas, with screen captures.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-download"/></svg><div><strong>Share in Word.</strong> <span>Export the meeting, notes and screenshots to a .docx.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield-check"/></svg><div><strong>Governed by Commerce Hub.</strong> <span>Admins see who is recording and can turn it off for a person or device.</span></div></li>
+          </ul>
+        </div>
+        <div class="mock reveal" aria-label="Illustration of Meeting Canvas">
+          <div class="mock-head"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-calendar"/></svg>Weekly merchandising sync<span class="badge"><span class="pulse" aria-hidden="true" style="width:7px;height:7px;border-radius:50%;background:currentColor"></span>Recording</span></div>
+          <div class="mock-body two">
+            <div class="mock-pane">
+              <h4>Live transcript</h4>
+              <div class="note-line"><time>09:02</time><span><b>Jordan:</b> Outerwear sell-through is ahead of plan in Seattle.</span></div>
+              <div class="note-line"><time>09:04</time><span><b>Priya:</b> Let's move the spring jackets forward a week.</span></div>
+              <div class="note-line"><time>09:06</time><span><b>Sam:</b> Price-change labels need to go out by Friday.</span></div>
+            </div>
+            <div class="mock-pane">
+              <h4>Insights</h4>
+              <div class="insight"><strong>Decision</strong>Bring the spring jacket launch forward one week.</div>
+              <div class="insight"><strong>Action</strong>Sam: send price-change labels to stores by Friday.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scenarios -->
+    <section class="section section--soft" id="scenarios">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">Scenarios</p>
+          <h2>Built for the people who run retail.</h2>
+          <p>Real requests the agents handle today, by role.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-package"/></svg>Store associate</div><p class="ask">Do we have these in a size 10, and where?</p><p class="outcome">Price, sizes and stock here, at nearby stores and online, in one tile.</p><div class="tags"><span class="badge badge--neutral">Commerce Agents</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shopping-cart"/></svg>Cashier</div><p class="ask">Add the trail runner, attach Karen, then park the sale.</p><p class="outcome">The cart is built and parked in Store Commerce, with an approval before each change.</p><div class="tags"><span class="badge badge--neutral">Commerce Agents</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg>Stylist and clienteling</div><p class="ask">What should I show Karen today?</p><p class="outcome">Loyalty tier, history and wish list, with personal recommendations and a note logged.</p><div class="tags"><span class="badge badge--neutral">Commerce Agents</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-globe"/></svg>Out of stock in store</div><p class="ask">Ship it to her home.</p><p class="outcome">Endless Aisle checks the online warehouse and places a ship-to-home order.</p><div class="tags"><span class="badge badge--neutral">Commerce Agents</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-building-complex"/></svg>Merchandising and pricing</div><p class="ask">What's the price and Gold-member price on item 0001?</p><p class="outcome">Released product, trade agreements and margin from Finance &amp; Operations.</p><div class="tags"><span class="badge badge--neutral">Commerce Agents · Commerce HQ</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-store"/></svg>Store manager</div><p class="ask">Approve the cart change on register 1 from the back office.</p><p class="outcome">Watch the conversation live and approve from the Hub; it's recorded in the audit log.</p><div class="tags"><span class="badge badge--neutral">Commerce Hub</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-lock"/></svg>Operations and IT</div><p class="ask">Only these agents and models in Chicago, and never void a transaction.</p><p class="outcome">A store override with blocked tools reaches every device in seconds, and keeps applying offline.</p><div class="tags"><span class="badge badge--neutral">Commerce Hub</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-boxes"/></svg>Inventory and supply chain</div><p class="ask">Count now.</p><p class="outcome">A camera on the shelf reconciles on-hand to exactly what is there, hands-free.</p><div class="tags"><span class="badge badge--neutral">Commerce Vision Agents</span></div></article>
+          <article class="card scenario reveal"><div class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-headset"/></svg>Restaurant and quick service</div><p class="ask">A large pepperoni and two sparkling waters.</p><p class="outcome">The order is taken by voice and created in Commerce.</p><div class="tags"><span class="badge badge--neutral">Commerce Voice Agents</span><span class="badge">Preview</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enterprise -->
+    <section class="section" id="enterprise">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield-check"/></svg>Enterprise ready</p>
+            <h2 style="font-size: var(--fs-h2)">In control by design.</h2>
+            <p style="margin-top:16px;font-size:var(--fs-lead);color:var(--ca-text-soft)">Agents that change data ask first. Admins decide what each store can do, and every remote action is on the record.</p>
+          </div>
+          <div class="shot reveal"><img class="only-light" src="assets/img/ca-approval-light.webp" width="1600" height="956" alt="An approval card asking to add a product to the cart, with Approve, Deny and Always allow" loading="lazy"><img class="only-dark" src="assets/img/ca-approval-dark.webp" width="1600" height="956" alt="An approval card asking to add a product to the cart, with Approve, Deny and Always allow" loading="lazy"></div>
+        </div>
+        <div class="grid-4" style="margin-top: clamp(40px, 5vw, 64px)">
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-key-round"/></svg></span><h3>Microsoft Entra ID</h3><p>Work accounts for people and devices, with roles for Admin, Operator, Viewer and store users.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-hand"/></svg></span><h3>Approvals</h3><p>Changes wait for a yes at the register or from the Hub. Policies can require approval every time.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-power"/></svg></span><h3>Policies and kill switch</h3><p>Allowed agents and models, blocked tools, a notice banner and a kill switch, at the org level with store overrides.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-scroll-text"/></svg></span><h3>Audit log</h3><p>Every remote action, policy change, role change and device change is recorded.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-eye"/></svg></span><h3>Privacy by default</h3><p>Conversation content leaves a device only while an operator is watching it. Voice is transcribed on the device.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cpu"/></svg></span><h3>Your choice of model</h3><p>Use cloud AI models or a local model, and let policy decide which ones each store may use.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge-check"/></svg></span><h3>Signed and auto-updating</h3><p>Code-signed Windows packages for x64 and Arm64 that update themselves on launch.</p></div>
+          <div class="card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-download"/></svg></span><h3>Deploy your way</h3><p>One install link for every PC, or push it to the fleet with App Installer or Microsoft Intune.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section--soft" id="how">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Live in your stores without custom development.</h2>
+        </div>
+        <div class="steps">
+          <div class="card step reveal"><h3>Install</h3><p>Install the signed Commerce Agents app on store and office PCs. It keeps itself up to date.</p></div>
+          <div class="card step reveal"><h3>Connect</h3><p>Point it at your Store Commerce register, Commerce Scale Unit and Finance &amp; Operations environment, and sign in with your work account.</p></div>
+          <div class="card step reveal"><h3>Govern</h3><p>Sign in to Commerce Hub, organize stores, set policies and help any store from your desk.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NRF / CTA -->
+    <section class="section" id="nrf">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <p class="eyebrow" style="color:#f77568"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-calendar"/></svg>NRF 2027: Retail's Big Show</p>
+          <h2>See every agent live at booth #3121.</h2>
+          <p>We're with PartnerTech at the Javits Center in New York. Book a slot and we'll walk you through Commerce Agents, Commerce Hub, Commerce Vision Agents and Commerce Voice Agents with your scenarios.</p>
+          <div class="cta-facts">
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-calendar"/></svg>January 10–12, 2027</span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-map-pin"/></svg>Javits Center, New York · Booth #3121</span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail"/></svg>sales@amicissolutions.com</span>
+          </div>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="mailto:sales@amicissolutions.com?subject=Meeting%20at%20NRF%202027%20(booth%203121)">Book time at NRF</a>
+            <a class="btn btn-secondary btn-lg" href="mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20demo">Book a demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top"><img src="amicis-logo.svg" alt="" width="34" height="34"><span class="brand-text"><strong>Amicis Solutions</strong><span>Microsoft Cloud Partner</span></span></a>
+          <p>Microsoft Dynamics 365 specialists for retail, restaurants, convenience and hospitality.</p>
+        </div>
+        <div>
+          <h3>Products</h3>
+          <ul>
+            <li><a href="#commerce-agents">Amicis Commerce Agents</a></li>
+            <li><a href="#hub">Amicis Commerce Hub</a></li>
+            <li><a href="#vision">Amicis Commerce Vision Agents</a></li>
+            <li><a href="#voice">Amicis Commerce Voice Agents</a></li>
+            <li><a href="#meeting-canvas">Amicis Meeting Canvas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Get started</h3>
+          <ul>
+            <li><a href="mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20demo">Book a demo</a></li>
+            <li><a href="#try">Try the live demo</a></li>
+            <li><a href="https://app-commerce-hub-img4ycg2q2arw.azurewebsites.net/">Sign in to Amicis Commerce Hub</a></li>
+            <li class="classic-link"><a href="https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/">Amicis Commerce Hub (classic)</a> · being retired</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="https://www.amicissolutions.com/">amicissolutions.com</a></li>
+            <li><a href="mailto:sales@amicissolutions.com">sales@amicissolutions.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© <span data-year>2026</span> Amicis Solutions Inc. All rights reserved.</span>
+        <span>Microsoft, Dynamics 365, Microsoft Entra, Microsoft Foundry and Intune are trademarks of the Microsoft group of companies. NVIDIA, Jetson and Nemotron are trademarks of NVIDIA Corporation. Contoso and the products shown are sample data. Icons by Lucide (ISC license).</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Inline the icon sprite so <use href> also works from file:// previews and older browsers.
+    fetch("assets/icons.svg").then(function (r) { return r.ok ? r.text() : ""; }).then(function (svg) {
+      if (!svg) return;
+      document.body.insertAdjacentHTML("afterbegin", svg);
+      document.querySelectorAll('use[href^="assets/icons.svg#"]').forEach(function (u) { u.setAttribute("href", u.getAttribute("href").replace("assets/icons.svg", "")); });
+    }).catch(function () {});
+  </script>
 </body>
 </html>
