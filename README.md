@@ -1,105 +1,38 @@
 # Amicis Commerce Agents
 
-## 🤖 AI Agents for Microsoft Dynamics 365 Commerce
+**AI agents for Microsoft Dynamics 365 Commerce.** Store associates, managers and head-office teams ask in plain language; the agents find products, build carts, look up customers and check prices in Commerce, and ask before they change anything.
 
-**Stop clicking through menus.** Control Store Commerce and Commerce HQ with natural language using voice or chat.
+[agent.amicis.cloud](https://agent.amicis.cloud) · [Sign in to Amicis Commerce Hub](https://app-commerce-hub-img4ycg2q2arw.azurewebsites.net/) · [Book a demo](mailto:sales@amicissolutions.com?subject=Amicis%20Commerce%20demo)
 
-🌐 [Website](https://amicissolutionsinc.github.io/commerce-agents) · 🚀 [Sign Up Free](https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/signup)
+> **Meet us at NRF 2027: Retail's Big Show.** Booth #3121 with PartnerTech · January 10–12, 2027 · Javits Center, New York.
 
----
+## Products
 
-### What's an AI Agent?
+| Product | What it does |
+| --- | --- |
+| **Amicis Commerce Agents** | Windows app for store teams and business users. Six role agents (Products & Stock, Cart & Checkout, Clienteling, Tasks, Endless Aisle, Commerce HQ) that work with Store Commerce, the Commerce Scale Unit and Commerce headquarters in Finance & Operations. |
+| **Amicis Commerce Hub** | Fleet status, live remote assist, approvals, policies with store overrides, a kill switch and a full audit log, with Microsoft Entra sign-in. |
+| **Amicis Commerce Vision Agents** | On-device store-floor AI on NVIDIA Jetson: Smart Basket, Inventory, Queue Buster, Style Advisor, Badge Scan and Fitness Coach, with hands-free voice. No cloud calls. |
+| **Amicis Commerce Voice Agents** *(Preview)* | Real-time voice ordering connected to Dynamics 365 Commerce, built on Microsoft Foundry. |
+| **Amicis Meeting Canvas** | Live meeting transcription on the device, AI notes and insights, and Word export. |
 
-Unlike chatbots that just answer questions, an AI agent can actually **do things**:
+Try Commerce Agents in your browser with sample data: [agent.amicis.cloud/try](https://agent.amicis.cloud/try/).
 
-| | Capability |
-|---|------------|
-| 🔍 | **Search & retrieve data** — Products, customers, orders, inventory |
-| ✏️ | **Update records** — Tasks, customer notes, client books |
-| 🤖 | **Automate workflows** — Multi-step processes triggered by voice |
+## This repository
 
-> *Say "find customer Karen Berg" and the agent finds her. Say "show me her purchase history" and it fetches her orders directly from Commerce. No menu navigation. Instant results.*
+The marketing site, served by GitHub Pages at `agent.amicis.cloud`. It's static HTML, CSS and JavaScript with no build step:
 
----
+- `index.html`: the page
+- `assets/css/site.css`: styles, using the same `--ca-*` design tokens as Commerce Agents and Commerce Hub (light and dark)
+- `assets/js/site.js`: theme toggle, tabs, mobile menu and the on-demand live demo
+- `assets/icons.svg`: [Lucide](https://lucide.dev) icons (ISC license)
+- `assets/img/`: product screenshots (sample Contoso data) and the social preview image
+- `try/`: a static build of the Commerce Agents interface in demo mode (scripted responses, sample data, no back end)
 
-## 🛒 Store Commerce Agent
+To preview locally: `python -m http.server 8088`, then open http://localhost:8088.
 
-**For POS terminals • Store Commerce App • Cloud POS**
-
-| Capability | Example Command |
-|------------|-----------------|
-| Customer lookup | *"Find customer Karen Berg"* |
-| Purchase history | *"Show me her recent orders"* |
-| Product search | *"Search for running shoes in size 10"* |
-| Inventory checks | *"Is this available in blue?"* |
-| Task management | *"What tasks are due today?"* |
-| Client book | *"Add this customer to my client book"* |
+The previous Amicis Commerce Hub is still available as [Amicis Commerce Hub (classic)](https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/) and will be retired.
 
 ---
 
-## 🏢 Commerce HQ Agent
-
-**For Finance & Operations • Commerce Headquarters** — *Coming Soon*
-
-- Workforce management and hiring
-- Order management and fulfillment
-- Inventory queries across locations
-- Product and assortment management
-- Reporting and analytics
-
----
-
-## ⚡ Key Features
-
-| Feature | Description |
-|---------|-------------|
-| 🎤 **Voice-First Control** | Push-to-talk microphone with spoken responses |
-| 💬 **Chat Input** | Type commands when voice isn't appropriate |
-| 🛒 **40+ Commerce Actions** | Direct integration with Retail Server APIs |
-| 🔌 **No Code Changes** | Works with existing Store Commerce installation |
-| 🌐 **Cloud Management** | Monitor all agents from a central dashboard |
-| 📊 **Conversation History** | Full audit trail of all interactions |
-
----
-
-## 🚀 How It Works
-
-| Step | Action |
-|------|--------|
-| **1. Install** | Download and run the installer on your POS terminal |
-| **2. Connect** | Agent auto-connects to Store Commerce — no extensions needed |
-| **3. Talk** | Say what you want done — the agent takes action |
-
-**No POS extensions. No code changes. No developer involvement.**
-
----
-
-## 📊 This Isn't Just a Chatbot
-
-| Capability | Traditional Chatbot | Amicis Agent |
-|------------|---------------------|--------------|
-| Screen Awareness | ❌ Can't see your POS | ✅ Sees screen + Commerce APIs |
-| Takes Action | ❌ Only answers questions | ✅ Fetches data, updates records |
-| Integration | ❌ Requires custom dev | ✅ Works instantly |
-| Voice Control | ❌ Text only | ✅ Voice-first with audio |
-| Remote Management | ❌ Not available | ✅ Cloud hub for all stores |
-
----
-
-## 🏆 Built by Microsoft Dynamics 365 Experts
-
-**Amicis Solutions** is a Microsoft Cloud Partner with 15+ years specializing in Microsoft Dynamics 365 for Retail, Restaurants, Convenience, and Hospitality.
-
-🏆 Microsoft Cloud Partner · 🛒 D365 Commerce · 🏢 D365 F&O · 📦 D365 SCM
-
----
-
-## Get Started
-
-🚀 **[Sign Up Free](https://web.happysky-5ae07867.eastus2.azurecontainerapps.io/signup)**
-
-📖 [Documentation](https://github.com/AmicisSolutionsInc/commerce-agents/wiki) · 💬 [Support](https://github.com/AmicisSolutionsInc/commerce-agents/issues)
-
----
-
-© 2026 Amicis Solutions Inc.
+**Amicis Solutions** is a Microsoft Cloud Partner specializing in Microsoft Dynamics 365 for retail, restaurants, convenience and hospitality. [amicissolutions.com](https://www.amicissolutions.com)
